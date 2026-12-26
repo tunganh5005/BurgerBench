@@ -1,0 +1,102 @@
+.publisher .record-body {
+  font-size: 14px;
+  line-height: 1.45;
+}
+.publisher .record-body > p {
+  margin-top: 0;
+}
+.publisher .record-body > a {
+  display: inline-block;
+  color: var(--blue);
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+.publish-item {
+  border-top: 1px solid var(--rule);
+}
+.publish-item summary {
+  cursor: pointer;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font-weight: 700;
+  padding: 12px 0;
+}
+.publish-item summary::-webkit-details-marker {
+  display: none;
+}
+.publish-item summary span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.publish-item summary::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin: 4px 6px;
+  border: solid var(--blue);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.publish-item[open] summary::after {
+  transform: rotate(225deg);
+}
+.publish-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.publish-fields {
+  display: grid;
+  gap: 14px;
+  padding: 4px 0 20px;
+}
+.publish-fields input {
+  width: 100%;
+}
+.publish-fields button {
+  justify-self: start;
+}
+.publish-option,
+.between-controls,
+.studio .between-controls label:not(.toggle) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.between-controls {
+  gap: 20px;
+}
+.between-controls input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--blue);
+}
+.publish-fields .dropdown {
+  width: 165px;
+}
+.publish-option {
+  align-items: end;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+.publish-option > input {
+  flex: 1 1 120px;
+}
+.publish-option label {
+  width: 74px;
+}
+.publish-option label + label {
+  width: 60px;
+}
+@media (max-width: 560px) {
+  #menu .card > .tools:has(.publisher) .button {
+    flex: 1;
+    width: auto;
+  }
+  .publish-option .dropdown {
+    width: 100%;
+  }
+}

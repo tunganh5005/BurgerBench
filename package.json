@@ -15,9 +15,12 @@
     "test": "node --test"
   },
   "dependencies": {
+    "@floating-ui/react": "^0.27.20",
     "express": "^5.1.0",
+    "pg": "^8.23.1",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^5.1.1",
